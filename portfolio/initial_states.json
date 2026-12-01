@@ -1,0 +1,14 @@
+{
+  "pick_the_black_bowl": {
+    "demo_0": {
+      "success": true,
+      "initial_state": [
+        1,
+        2
+      ]
+    },
+    "demo_1": {
+      "success": false
+    }
+  }
+}
