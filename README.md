@@ -1,8 +1,26 @@
-# 按空间指令选碗摆盘的视觉语言动作系统
+# LIBERO 机器人操作策略评测起点校验系统
 
-桌面有多个相似的碗，操作人员用相对位置指明目标。机械臂必须听懂指令、抓对碗并放上盘；抓起其他碗也属于任务失败。
+为两版操作策略准备可直接对照的评测回合，按任务和专家示教编号核对初始状态。输出可用回合、跳过回合及状态摘要，使后续评测可追溯到相同起点。
 
-[代码、样例和运行方式](portfolio/README.md)
+**[查看核心源码 · `libero_manifest.py`](libero_manifest.py)**
 
-原工程 https://github.com/moojink/openvla-oft ，对应提交为 `e4287e94541f459edc4feabc4e181f537cd569a8`。
-需要原工程接口的用例，请检出此版本，将本仓库的 portfolio 目录放在其根目录，再按项目说明运行。
+[test_portfolio.py](test_portfolio.py) · [initial_states.json](initial_states.json)
+
+## 快速运行
+
+在本仓库根目录运行。环境要求：Python 3.11 或更高版本。
+
+```sh
+python libero_manifest.py initial_states.json initial_states.json --task "pick the black bowl" --trials 2
+python -B -m unittest discover -s . -v
+```
+
+## 验证范围
+
+用“拿起黑碗”的两个合成回合核对，第一回合可用，第二回合因专家示教失败被跳过。把第一回合向量中的 2 改为 3 后，报告定位到第一回合的起点差异。
+
+[输入格式、接口说明与更多用法](IMPLEMENTATION.md)
+
+## 接口与来源
+
+接口或数据格式参考 openvla-oft。[来源与对应版本](UPSTREAM.md)
