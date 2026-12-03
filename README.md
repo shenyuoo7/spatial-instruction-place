@@ -18,8 +18,4 @@ python -B -m unittest discover -s . -v
 
 - [查看核心源码 · libero_manifest.py](project-extensions/spatial-instruction-place/libero_manifest.py)
 - [模型实现](prismatic) · [微调入口](vla-scripts) · [机器人任务评测](experiments)
-- [接口、输入格式与示例](project-extensions/spatial-instruction-place/IMPLEMENTATION.md)
-
-## 开源组件与许可
-
-OpenVLA-OFT 提供操作策略与 LIBERO 评测代码。 [OpenVLA-OFT 固定版本](https://github.com/moojink/openvla-oft/tree/e4287e94541f459edc4feabc4e181f537cd569a8) · [构建文档](README.upstream.md) · [许可说明](LICENSE)
+- [接口、输入格式与示例](project-extensions/spatial-instruction-place/IMPLEMENTATION.md) · [OpenVLA-OFT 工程文档](README.upstream.md)
